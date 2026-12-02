@@ -1,0 +1,8 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+*.iml
+*.jks
+# Holds the SDK path and PRIM_API_KEY: never commit
+local.properties
