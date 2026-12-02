@@ -29,6 +29,9 @@ Always automatic: straight-line distance x 1.3 at 80 m/min, rounded up, plus a f
 while the app is open and computed on the phone. No advice is shown if the location is worse than ±300 m or the walk exceeds 60 min.
 The widget has no background location: it uses the walk estimated the last time the app was open.
 
+## Code licence
+MIT, see [LICENSE](LICENSE). It does not cover the station data below.
+
 ## Data licence
 `app/src/main/assets/stations.json` is derived from Île-de-France Mobilités open data (https://data.iledefrance-mobilites.fr):
 - `arrets-lignes` and `referentiel-des-lignes`, under the Open Database License (ODbL)
