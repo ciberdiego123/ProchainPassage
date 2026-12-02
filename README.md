@@ -28,3 +28,12 @@ in between it moves to the next departure already fetched, without using the API
 Always automatic: straight-line distance x 1.3 at 80 m/min, rounded up, plus a fixed 2 min margin. Refreshed every minute
 while the app is open and computed on the phone. No advice is shown if the location is worse than ±300 m or the walk exceeds 60 min.
 The widget has no background location: it uses the walk estimated the last time the app was open.
+
+## Data licence
+`app/src/main/assets/stations.json` is derived from Île-de-France Mobilités open data (https://data.iledefrance-mobilites.fr):
+- `arrets-lignes` and `referentiel-des-lignes`, under the Open Database License (ODbL)
+- `relations`, `zones-d-arrets` and `zones-de-correspondance`, under Licence Ouverte v2.0 (Etalab)
+
+That derived file is made available under the ODbL: https://opendatacommons.org/licenses/odbl/1-0/
+
+Unofficial project, not affiliated with Île-de-France Mobilités, RATP or SNCF.
